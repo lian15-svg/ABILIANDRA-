@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Abiliandra Putra Hutama</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#000;
+      display:flex;
+      justify-content:center;
+      padding:0px;
+    }
+
+    .cv{
+      width:9000px;
+      background:#000;
+      color:WHITE;
+      padding:4000px;
+      border:8px solid #d9d9d9;
+      min-height:100vh;
+    }
+
+    .top{
+      display:flex;
+      gap:40px;
+      align-item:stretch;
+    }
+
+    .left{
+      width:100%;
+    }
+
+    .right{
+      width:100%;
+    }
+
+    .photo{
+      border:10px solid #e5e5e5;
+      overflow:hidden;
+      margin-bottom:25px;
+    }
+
+    .photo img{
+      width:100%;
+      display:block;
+    }
+
+    .title{
+      background:#b7a79b;
+      color:black;
+      text-align:center;
+      font-size:22px;
+      font-weight:bold;
+      padding:10px;
+      margin:20px 0;
+      letter-spacing:1px;
+    }
+
+    .section{
+      margin-bottom:25px;
+    }
+
+    .section p{
+      margin:6px 0;
+      line-height:1.5;
+      font-size:18px;
+    }
+
+    .bold{
+      font-weight:bold;
+    }
+
+    .education-item{
+      margin-bottom:20px;
+    }
+
+    .education-item h3{
+      font-size:18px;
+      margin-bottom:5px;
+    }
+
+    .education-item p{
+      font-size:20px;
+      font-weight:bold;
+    }
+
+    .profile-text{
+      font-size:17px;
+      line-height:1.8;
+      text-align:justify;
+    }
+
+    .experience ul{
+      list-style:none;
+      padding-left:0;
+    }
+
+    .experience li{
+      margin-bottom:12px;
+      font-size:18px;
+    }
+
+    .contact{
+      margin-top:30px;
+      border-top:8px solid #d9d9d9;
+      padding-top:30px;
+    }
+
+    .contact-title{
+      width:350px;
+      margin:auto;
+      background:#8c868e;
+      text-align:center;
+      padding:12px;
+      font-size:22px;
+      font-style:italic;
+      font-weight:bold;
+      margin-bottom:25px;
+    }
+
+    .contact-box{
+      display:flex;
+      justify-content:center;
+      gap:15px;
+      flex-wrap:wrap;
+    }
+
+    .contact-item{
+      background:#8c868e;
+      padding:15px 25px;
+      min-width:300px;
+      text-align:center;
+      font-size:20px;
+    }
+
+    @media(max-width:768px){
+      .top{
+        flex-direction:column;
+      }
+
+      .left, .right{
+        width:100%;
+      }
+
+      .cv{
+        padding:20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv">
+
+    <div class="top">
+
+      <!-- LEFT -->
+      <div class="left">
+
+        <div class="photo">
+          <img src="liancv.png" alt="Foto Profil">
+        </div>
+
+        <div class="title">DATA PRIBADI</div>
+
+        <div class="section">
+          <p><span class="bold">NAMA :</span><br>ABILIANDRA PUTRA HUTAMA</p>
+
+          <p><span class="bold">UMUR :</span><br>17 TAHUN</p>
+
+          <p><span class="bold">TEMPAT TANGGAL LAHIR :</span><br>LEBAK, 05-07-2009</p>
+
+          <p><span class="bold">JENIS KELAMIN :</span><br>LAKI-LAKI</p>
+
+          <p><span class="bold">STATUS :</span><br>PELAJAR</p>
+
+          <p>
+            kp.sindanglaya ds.narimbang Mulya kec Rangkasbitung
+            kab.lebak prov.banten
+          </p>
+        </div>
+
+        <div class="title">PENGALAMAN</div>
+
+        <div class="experience">
+          <ul>
+            <li>- INSTALASI DEBIAN SERVER</li>
+            <li>- KONFIGURASI JARINGAN LAN</li>
+            <li>- SETING MIKROTIK</li>
+            <li>- MEMBUAT TOPOLOGI JARINGAN</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right">
+
+        <div class="title">PENDIDIKAN</div>
+
+        <div class="section">
+
+          <div class="education-item">
+            <h3>2013-2014 :</h3>
+            <p>TK AISYAH</p>
+          </div>
+
+          <div class="education-item">
+            <h3>2015-2021 :</h3>
+            <p>SDN 02 NARIMBANG MULYA</p>
+          </div>
+
+          <div class="education-item">
+            <h3>2022-2024 :</h3>
+            <p>MTSN 01 LEBAK</p>
+          </div>
+
+        </div>
+
+        <div class="title">PROFIL</div>
+
+        <div class="profile-text">
+          Students of SMKN 1 RANGKASBITUNG majoring in
+          Computer Network Engineering (TKJ) are interested
+          in the field of computers and networks, such as
+          network installation, setting up Debian servers and so on.
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact">
+
+      <div class="contact-title">
+        KONTAK
+      </div>
+
+      <div class="contact-box">
+
+        <div class="contact-item">
+          abiliandra.putra26@smk.belajar.id
+        </div>
+
+        <div class="contact-item">
+          0856-7252-088
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
